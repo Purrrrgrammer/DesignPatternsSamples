@@ -1,9 +1,11 @@
-﻿namespace DesignPatternsSamples;
+﻿using DesignPatternsSamples.StructuralDesignPatterns.Prototype;
+
+namespace DesignPatternsSamples;
 
 class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Hello, World!");
+        PrototypeSample.Run();
     }
 }
